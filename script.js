@@ -18,5 +18,5 @@ btn.addEventListener("click", () => {
     color.innerText = colorCode;
 })
 
-// Right Education Gives wings to Fly
+
 
